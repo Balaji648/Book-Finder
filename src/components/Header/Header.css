@@ -1,0 +1,17 @@
+.header-content{
+    min-height: 90vh;
+    /* background: linear-gradient(rgba(141, 39, 174, 0.3), rgba(141, 39, 174, 0.5)), url("../../images/Man-Reading-a-Book-Vector-Illustration.svg") center/cover no-repeat; */
+     background:linear-gradient(rgba(246, 242, 242, 0.167),rgba(0, 0, 0, 0.792)), url("../../assets/Man-Reading-a-Book-Vector-Illustration.svg") center/cover no-repeat;
+    flex-direction: column;
+    background-size: contain;
+}
+.header-title{
+    font-size: 4.2rem;
+    /* font-family: "Josefin Sans", sans-serif; */
+}
+.header-text{
+    margin-top: -1.8rem;
+    margin-bottom: 2.8rem;
+    opacity: 0.8;
+    max-width: 770px;
+}
